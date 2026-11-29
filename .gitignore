@@ -13,3 +13,25 @@
 # frontend code
 node_modules/
 dist/
+
+# Generated IC declarations (auto-generated from canister definitions)
+src/declarations/
+
+# Environment and local files
+.env
+.env.local
+.env*.local
+
+# OS and editor files
+*.swp
+*.swo
+*~
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Build artifacts
+*.wasm
+*.wasm.gz
+
